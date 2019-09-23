@@ -49,4 +49,8 @@ module.exports = {
   await updatePosts()
 }, 36000000)
    ```
-   Some screenshots of Bot working:
+   ## Try to use this bot: [@iWebinarsBot](https://telegram.me/iWebinarsBot)
+
+  ### Important! This bot working on free Heroku account, and if nobody use it, Heroku made it sleep. If it not working and you want to checkout it, please write me in telegram: [zangievm](https://t.me/zangievm)
+
+
