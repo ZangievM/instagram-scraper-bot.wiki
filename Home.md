@@ -8,7 +8,7 @@ From every page you can scrap only first 12 posts.
 How can you do that:
 
    1. Get `html` of your page
-   2. Match to data by this RegExp: `/<script type="text\/javascript">window\._sharedData = (.*)<\/script>/` (**More about it in [instApi.js file](cnjf)**)
+   2. Match to data by this RegExp: `/<script type="text\/javascript">window\._sharedData = (.*)<\/script>/` (**More about it in [instApi.js file](https://github.com/ZangievM/instagram-scraper-bot/blob/master/instApi.js)**)
   
   But what the purpose of saving this data to database? As I said above, **we can scrap data only from open pages and only 12 posts**.
   And here we have two problems:
@@ -19,11 +19,11 @@ How can you do that:
   But if data have been saved to database when we scrap it, this problems are almost solved.
   
  ### About bot working
- If you want to use this bot you need configure [config.js](djdj) file:
+ If you want to use this bot you need configure [config.js](https://github.com/ZangievM/instagram-scraper-bot/blob/master/config.js) file:
     
    1. Register your bot in [@BotFather](https://telegram.me/botfather)
-   2. Get `token` of your bot and add it to [config.js](djdj)
-   3. Add your `MongoDB` connection link to [config.js](djdj)
+   2. Get `token` of your bot and add it to [config.js](https://github.com/ZangievM/instagram-scraper-bot/blob/master/config.js)
+   3. Add your `MongoDB` connection link to [config.js](https://github.com/ZangievM/instagram-scraper-bot/blob/master/config.js)
    4. Add links of Instagram pages that you want to observe
    
    **config.js file:**
