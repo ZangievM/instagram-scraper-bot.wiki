@@ -26,7 +26,7 @@ How can you do that:
    3. Add your `MongoDB` connection link to [config.js](https://github.com/ZangievM/instagram-scraper-bot/blob/master/config.js)
    4. Add links of Instagram pages that you want to observe
    
-   **config.js file:**
+   **[config.js file:](https://github.com/ZangievM/instagram-scraper-bot/blob/master/config.js)**
    
    ```javascript
 const telegramToken = '<your telegram token>'
@@ -51,6 +51,8 @@ module.exports = {
    ```
    ## Try to use this bot: [@iWebinarsBot](https://telegram.me/iWebinarsBot)
 
-  ### Important! This bot working on free Heroku account, and if nobody use it, Heroku made it sleep. If it not working and you want to checkout it, please write me in telegram: [zangievm](https://t.me/zangievm)
+  ### Important! This bot working on free Heroku account, and if nobody use it, Heroku made it sleep.
+
+  ###  If Bot not working and you want to checkout it, please write me in telegram: [zangievm](https://t.me/zangievm) :pray:
 
 
