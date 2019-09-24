@@ -10,7 +10,7 @@ How can you do that:
    1. Get `html` of your page
    2. Match to data by this RegExp: `/<script type="text\/javascript">window\._sharedData = (.*)<\/script>/` (**More about it in [instApi.js file](https://github.com/ZangievM/instagram-scraper-bot/blob/master/instApi.js)**)
   
-  But what the purpose of saving this data to database? As I said above, **we can scrap data only from open pages and only 12 posts**.
+  But what the purpose of saving this data to database? As I said above, **we can scrap data only from open pages and only first 12 posts**.
   And here we have two problems:
   
    1. If user adds new posts to his page, we lost his previous ones
