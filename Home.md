@@ -1,5 +1,5 @@
-Since Instagram limited its API, developers can get the data only from logged in page. 
-This bot can scrape links of posts from Instagram pages (**only open!**) and save them to `MongoDB` for future uses. 
+Since Instagram limited its API, developers can get the data only from logged in pages. 
+This bot can scrape links of posts from Instagram pages (**only open!**) and save them to `MongoDB` for future use. 
 
 ### How does it works?
 
